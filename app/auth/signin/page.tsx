@@ -1,3 +1,4 @@
+import { login } from "@/lib/auth";
 
 export default function SignInPage() {
   return (
@@ -12,8 +13,11 @@ export default function SignInPage() {
           </p>
         </div>
 
-        <div className="mt-8">
-          <button className="w-full flex items-center justify-center gap-3 px-4 py-3 border border-gray-300 rounded-lg text-gray-700 bg-white hover:bg-gray-50 transition-colors duration-200">
+        <form action={login} className="mt-8">
+          <button
+            type="submit"
+            className="w-full flex items-center justify-center gap-3 px-4 py-3 border border-gray-300 rounded-lg text-gray-700 bg-white hover:bg-gray-50 transition-colors duration-200"
+          >
             <svg
               className="w-6 h-6"
               fill="currentColor"
@@ -28,7 +32,7 @@ export default function SignInPage() {
             </svg>
             <span className="text-base font-medium">Continue with GitHub</span>
           </button>
-        </div>
+        </form>
 
         <div className="mt-6 text-center text-sm text-gray-500">
           By signing in, you agree to our{" "}
